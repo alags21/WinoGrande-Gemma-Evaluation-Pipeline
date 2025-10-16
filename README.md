@@ -22,4 +22,4 @@ This script evaluates the **Gemma-2-2B** model on the **WinoGrande** dataset usi
     - `"summary"`: total processed count and collection stats
 
 ## Results
-- ** Gemma-2-2b achieved 69.87% accuracy on 5725 randomly sampled questions from winogrande_xl dataset's train split.
+- Gemma-2-2b achieved **69.87%** accuracy on **5725 randomly sampled questions** from winogrande_xl dataset's train split.
